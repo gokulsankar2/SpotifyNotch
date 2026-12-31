@@ -29,8 +29,10 @@ controls **Spotify Connect** state from any device, not just this Mac.
 
 ## Setup
 
-1. Download the latest `SpotifyNotch.dmg` from Releases, drag the app to
-   `/Applications`, and launch it.
+There is no prebuilt download yet: apps shared outside the App Store need a
+paid Apple Developer ID certificate, or macOS blocks them by default.
+
+1. [Build the app from source](#building-from-source) and run it.
 2. Click the waveform icon in the menu bar → **Connect Spotify…**.
 3. Approve access in the browser window that opens. That's it — the app
    registers itself as a login item on first successful connect, so it will be
@@ -62,7 +64,7 @@ Authorization Code with **PKCE**, and tokens live in the macOS Keychain.
 ## Building from source
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/gokulsankar2/SpotifyNotch.git
 cd SpotifyNotch
 open SpotifyNotch.xcodeproj
 ```
